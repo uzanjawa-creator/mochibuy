@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mochi Premium</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body{
+      font-family:'Poppins',sans-serif;
+      padding-top:70px;
+    }
+
+    .navbar{
+      transition:0.3s;
+    }
+
+    .hero{
+      background:url('https://images.unsplash.com/photo-1604908177522-402f9f6e9d8e') center/cover no-repeat;
+      height:500px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:white;
+      background-color:rgba(0,0,0,0.5);
+      background-blend-mode:darken;
+    }
+
+    .hero h1{
+      font-size:3rem;
+      font-weight:700;
+    }
+
+    .card{
+      border:none;
+      border-radius:15px;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 15px 30px rgba(0,0,0,0.15);
+    }
+
+    .card img{
+      height:250px;
+      object-fit:cover;
+    }
+
+    .btn-primary{
+      background:#8B0000;
+      border:none;
+    }
+
+    .btn-primary:hover{
+      background:#a30000;
+    }
+
+    footer{
+      background:#111;
+    }
+
+    iframe{
+      border-radius:15px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Mochi Premium</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#produk">Produk</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testimoni">Testimoni</a></li>
+        <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- CAROUSEL -->
+<div id="carouselExample" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <img src="https://media.istockphoto.com/id/1202794493/id/foto/keluarga-membuat-mochi-menjelang-tahun-baru.webp?a=1&b=1&s=612x612&w=0&k=20&c=dZDq_t5MFDfo_J9dqFlDXsHnu9vGM6tie8eu2pW2SL0="
+           class="d-block w-100"
+           style="height:550px; object-fit:cover;">
+      <div class="carousel-caption">
+        <h1 class="fw-bold">Mochi Original</h1>
+        <p>Lembut dan manis khas Jepang</p>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://media.istockphoto.com/id/1788165430/id/foto/cokelat-tiramisu-mochi.jpg?s=612x612&w=is&k=20&c=pJHPCEd8XWX9mE5a9rZUHY86FVe_WGnZz6VThwamZ9g="
+           class="d-block w-100"
+           style="height:550px; object-fit:cover;">
+      <div class="carousel-caption">
+        <h1 class="fw-bold">Mochi Coklat</h1>
+        <p>Coklat lumer premium</p>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://media.istockphoto.com/id/2172122401/id/foto/mochi-gurun-tradisional-jepang-dengan-teh-matcha-latte.jpg?s=612x612&w=0&k=20&c=P1ZihhhyucbN7K7U0pMYZgRViLHq-4WTuCLwwwqEafw="
+           class="d-block w-100"
+           style="height:550px; object-fit:cover;">
+      <div class="carousel-caption">
+        <h1 class="fw-bold">Mochi Matcha</h1>
+        <p>Rasa matcha autentik Jepang</p>
+      </div>
+    </div>
+
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+
+<!-- PRODUK -->
+<section id="produk" class="container my-5">
+  <h2 class="text-center fw-bold mb-5">Produk Kami</h2>
+
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkY2-OXIbUN24Spf15B6FAIGmu1wRMMCUUrw&s" class="card-img-top" alt="Mochi Original">
+        <div class="card-body text-center">
+          <h5 class="fw-bold">Mochi Original</h5>
+          <p>Isian kacang manis dengan tekstur lembut.</p>
+          <button class="btn btn-primary">Pesan Sekarang</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <img src="data:image/jpeg;base64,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">
+        <div class="card-body text-center">
+          <h5 class="fw-bold">Mochi Coklat</h5>
+          <p>Coklat lumer premium favorit semua kalangan.</p>
+          <button class="btn btn-primary">Pesan Sekarang</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLhaiuh-W1HqrG2N8abJLe6mfAIYwwPfs2mg&s">
+        <div class="card-body text-center">
+          <h5 class="fw-bold">Mochi Matcha</h5>
+          <p>Rasa matcha segar khas Jepang.</p>
+          <button class="btn btn-primary">Pesan Sekarang</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="container my-5">
+  <h2 class="text-center fw-bold mb-5">About Us</h2>
+
+  <div class="row align-items-center">
+
+    <div class="col-md-6 text-center">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4HkgcsGtMLcT0eWUr8814jYxW6S-miKVwpA&s"
+           class="img-fluid rounded shadow"
+           style="max-width:110%; margin-left:30px;">
+    </div>
+
+    <div class="col-md-6">
+      <h3 class="fw-bold">Mochi Premium</h3>
+
+      <p>
+        Mochi Premium merupakan UMKM yang menghadirkan mochi berkualitas tinggi
+        dengan bahan pilihan dan rasa autentik Jepang.
+      </p>
+
+      <p>
+        Kami menyediakan berbagai varian rasa seperti original, coklat,
+        dan matcha dengan tekstur lembut dan premium.
+      </p>
+
+      <button class="btn btn-primary">
+        Pelajari Lebih Lanjut
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- TESTIMONI -->
+<section id="testimoni" class="bg-light py-5">
+  <div class="container">
+
+    <h2 class="text-center fw-bold mb-5">
+      Testimoni Pelanggan
+    </h2>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card shadow p-4 text-center">
+          <p>"Mochinya lembut banget dan enak!"</p>
+          <h5>⭐⭐⭐⭐⭐</h5>
+          <small>- Andi</small>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow p-4 text-center">
+          <p>"Coklatnya lumer dan premium."</p>
+          <h5>⭐⭐⭐⭐⭐</h5>
+          <small>- Siti</small>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow p-4 text-center">
+          <p>"Matchanya wangi dan rasanya autentik."</p>
+          <h5>⭐⭐⭐⭐⭐</h5>
+          <small>- Budi</small>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="container my-5">
+  <h2 class="text-center fw-bold mb-4">FAQ</h2>
+
+  <div class="accordion" id="faqAccordion">
+
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">
+          Apakah mochi dibuat fresh setiap hari?
+        </button>
+      </h2>
+
+      <div id="faq1" class="accordion-collapse collapse show">
+        <div class="accordion-body">
+          Ya, mochi dibuat fresh setiap hari agar kualitas tetap terjaga.
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+          Apakah tersedia layanan delivery?
+        </button>
+      </h2>
+
+      <div id="faq2" class="accordion-collapse collapse">
+        <div class="accordion-body">
+          Kami menyediakan layanan delivery melalui WhatsApp dan aplikasi online.
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq3">
+          Berapa lama mochi bertahan?
+        </button>
+      </h2>
+
+      <div id="faq3" class="accordion-collapse collapse">
+        <div class="accordion-body">
+          Mochi dapat bertahan 2-3 hari jika disimpan di tempat dingin.
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak" class="container my-5">
+
+  <h2 class="text-center fw-bold mb-5">
+    Contact Us
+  </h2>
+
+  <div class="row g-4">
+
+    <!-- FORM -->
+    <div class="col-md-6">
+      <div class="card shadow p-4">
+
+        <form>
+
+          <div class="mb-3">
+            <label class="form-label">Nama</label>
+            <input type="text" class="form-control">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Pesan</label>
+            <textarea class="form-control" rows="5"></textarea>
+          </div>
+
+          <button class="btn btn-primary w-100">
+            Kirim Pesan
+          </button>
+
+        </form>
+
+      </div>
+    </div>
+
+    <!-- MAPS -->
+    <div class="col-md-6">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126920.36566694986!2d106.68943153184044!3d-6.229728024846422!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3f0f7d7f8df%3A0x301576d14feb9c0!2sJakarta!5e0!3m2!1sid!2sid!4v1710000000000"
+        width="100%"
+        height="100%"
+        style="min-height:350px; border:0;"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-white text-center py-4">
+  <p class="mb-0">
+    © 2026 Mochi Premium | All Rights Reserved
+  </p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
